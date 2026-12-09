@@ -2,17 +2,9 @@
   <img src="https://raw.githubusercontent.com/FCTPS/.github/main/profile/assets/banner.svg" width="100%" alt="FCTPS">
 </p>
 
-<h1 align="center">FCTPS</h1>
-
-<p align="center">
-  Independent Software Development
-  <br>
-  Building software, exploring ideas, engineering solutions.
-</p>
-
 ---
 
-We develop independent software projects focused on engineering, technology and user experience.
+We develop software projects focused on engineering, technology and user experience.
 
 Our work explores software development, interactive applications and technical experimentation.
 
