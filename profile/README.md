@@ -12,7 +12,7 @@ Our work explores software development, interactive applications and technical e
 
 ## Projects
 
-### ♛ DeepRook
+### <img src="https://raw.githubusercontent.com/FCTPS/.github/main/profile/assets/DeepRookLogo.jpeg" width="28" height="28" align="absmiddle" alt=""> DeepRook
 **Chess Game**
 
 A chess game developed in C++ with SFML, featuring an interactive graphical interface and complete chess gameplay.
@@ -30,7 +30,7 @@ A chess game developed in C++ with SFML, featuring an interactive graphical inte
 
 ---
 
-### 🎸🎹 Sonora
+### <img src="https://raw.githubusercontent.com/FCTPS/.github/main/profile/assets/SonoraLogo.png" width="28" height="28" align="absmiddle" alt=""> Sonora
 **Interactive Guitar & Piano Learning**
 
 Learn guitar and piano by playing. Sonora listens through your microphone, validates notes and chords in real time, and displays mistakes on the tablature or keyboard.
